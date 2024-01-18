@@ -16,3 +16,7 @@ Let's start by checking if the library is installed in the project. <br/>
 4. Dependencies
 5. NuGet
 6. Right-click on it and select **Manage NuGet packages...**
+
+![NuGet Image](https://github.com/Colima-97/LearningXImages/blob/main/Images/L1-Essentials/NuGet.png)
+
+There you can check if the library is installed, probably it already is, just in case. <br/>
