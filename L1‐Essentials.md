@@ -63,4 +63,4 @@ The most important one is the `x:Name="icon"` because that's the way we can acce
 
 ![Image in Login Page](https://github.com/Colima-97/LearningXImages/blob/main/Images/L1-Essentials/ImageRow.png)
 
-In the behind
+In the code behind, create a new method to change the image icon. <br/>
