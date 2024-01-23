@@ -19,4 +19,28 @@ Let's start by checking if the library is installed in the project. <br/>
 
 ![NuGet Image](https://github.com/Colima-97/LearningXImages/blob/main/Images/L1-Essentials/NuGet.png)
 
-There you can check if the library is installed, probably it already is, just in case. <br/>
+There you can check if the library is installed, probably it already is, just in case 😉. <br/>
+
+# Device information
+
+The device information will help us with different things, for example:
+
+```
+// Operating System Version Number (7.0)
+var version = DeviceInfo.VersionString;
+
+// Platform (Android)
+var platform = DeviceInfo.Platform;
+
+// Idiom (Phone)
+var idiom = DeviceInfo.Idiom;
+```
+
+Check the operative system (Android 7.0, iOS 8.1), the platform (Android, iOS, macOS), and even if the device is a phone or a tablet.
+
+We are going to display an Android or an Apple image depending on the device platform.
+
+### Add images to the shared project
+
+Normally you have to add the images to each platform, but you have to upload multiple ones in different resolutions. <br/>
+Instead, we are going to attach only one and in only one platform, the shared project. <br/>
