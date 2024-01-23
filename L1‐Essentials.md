@@ -4,8 +4,8 @@ You can find the source code [here](https://github.com/xamarin/Essentials) or th
 
 In the official documents, you will see the whole potential of **Xamarin.Essentials**. <br/>
 However, we will only see two main features: <br/>
-* [Device Information](https://learn.microsoft.com/en-us/xamarin/essentials/device-information?context=xamarin%2Fxamarin-forms&tabs=ios)
-* [Connectivity](https://learn.microsoft.com/en-us/xamarin/essentials/connectivity?context=xamarin%2Fxamarin-forms&tabs=android)
+1.  [Device Information](https://learn.microsoft.com/en-us/xamarin/essentials/device-information?context=xamarin%2Fxamarin-forms&tabs=ios)
+2. [Connectivity](https://learn.microsoft.com/en-us/xamarin/essentials/connectivity?context=xamarin%2Fxamarin-forms&tabs=android)
 
 
 ***
@@ -21,7 +21,7 @@ Let's start by checking if the library is installed in the project. <br/>
 
 There you can check if the library is installed, probably it already is, just in case 😉. <br/>
 
-# Device information
+# 1. Device information
 
 The device information will help us with different things, for example:
 
